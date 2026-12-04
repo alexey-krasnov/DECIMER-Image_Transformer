@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-DECIMER V2.7.2 Python Package
+DECIMER V2.8.1 Python Package
 =============================
 
 Deep lEarning for Chemical ImagE Recognition (DECIMER) project

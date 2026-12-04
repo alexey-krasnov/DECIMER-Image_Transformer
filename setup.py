@@ -6,7 +6,7 @@ import setuptools
 if (
     platform.processor() == "arm" or platform.processor() == "i386"
 ) and platform.system() == "Darwin":
-    tensorflow_os = "tensorflow-macos>=2.10.0,<=2.20.0"
+    tensorflow_os = "tensorflow>=2.10.0,<=2.20.0"
 else:
     tensorflow_os = "tensorflow>=2.12.0,<=2.20.0"
 
